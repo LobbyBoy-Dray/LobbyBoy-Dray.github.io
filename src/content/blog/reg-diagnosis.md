@@ -199,6 +199,7 @@ Some say that residual plots are nearly useless when $n_i$s are small or using u
 
 ## 3. References
 
+- [🙋‍♂️Notion - a more detailed note on regression diagnostics](https://cranegao.notion.site/Regression-diagnostics-44087af73ea642e8bcb20a06b3410b34)
 - [A quick and comprehensive review of logistic reg](https://online.stat.psu.edu/stat462/no)
 - [Identify influential observations in logistic reg](https://stats.oarc.ucla.edu/stata/webbooks/logistic/chapter3/lesson-3-logistic-regression-diagnostics-2/)
 - [Model diagnostics for logistic regression (heavily rely on plotting)](https://online.stat.psu.edu/stat504/lesson/7/7.2)
